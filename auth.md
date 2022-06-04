@@ -5,7 +5,7 @@ Most endpoints of the api require you to send a Bearer type api token inside the
 This token is obtained by making a POST request to the /auth endpoint and supplying a discord oAuth2 authorization code for the RatingTool application like shown below.
 
 ```bash
-curl -X POST https://api.ratingtool.xyz/auth?code=jlAzWyn8aa7M2iZYq3MfRZmPxRul2h -H "Content-Type: application/json" -H "Content-Length: 0" 
+curl -X POST https://api.ratingtool.xyz/auth?code=jlAzWyn8aa7M2iZYq3MfRZmPxRul2h
 ```
 
 A response might look like this:
