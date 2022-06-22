@@ -79,4 +79,4 @@ An example body might look like the following:
 }
 ```
 
-The response to a post request will be a 200 Success Response with the new config in the body of the response
+The response to a post request will be a 200 success response with the new config in the body of the response
