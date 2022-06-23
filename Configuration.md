@@ -46,7 +46,7 @@ Response:
 
 Updating a config is just as easy as retrieving one. Just submit a POST request to this endpoint and set the body of the request to the config object.
 
-****Careful! Don't wrap your config in a object called config, as shown in the response above! The config itself must be the body****
+****Careful! Don't wrap your config in an object called config, as shown in the response above! The config itself must be the body****
 
 An example body might look like the following:
 
